@@ -64,7 +64,7 @@
     "region": "충남",
     "address": "충청남도 태안군 남면 기업도시로 1298 (한국테크노링 내)",
     "hours": "월별 공식 운영 일정 공지 기준 (고객센터 1551-1298)",
-    "closedDays": "비운영일 및 동계 정비 기간 별도 공지",
+    "closedDays": "비운영일 및 동계 휴장 (12/6 운영 종료 · 차기 시즌 공지 대기)",
     "parking": "무료 주차 가능 (현금 없는 매장 운영)",
     "noReservationPerks": "라운지 관람, 키즈 라운지, 현대·기아·제네시스 전시차 관람, 센터 투어 프로그램",
     "featuredVehicles": [
@@ -79,7 +79,7 @@
       "아이오닉 5 N 드리프트 택시(4만 원)·레벨 1(12~13만 원) 등 가성비 최상",
       "블루멤버스 / 기아멤버스 포인트 결제 지원"
     ],
-    "winterOpen": true,
+    "winterOpen": false,
     "indoor": false,
     "officialUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
     "mapQuery": "HMG 드라이빙 익스피리언스 센터 태안"

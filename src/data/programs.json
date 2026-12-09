@@ -32,7 +32,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12/08~31 · 12/02 확인)"
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/09 확인)"
   },
   {
     "id": "bmw-offroad-taxi",
@@ -42,25 +42,27 @@
     "brandLabel": "BMW",
     "commonTag": "taxi",
     "region": "인천",
-    "priceMin": 50000,
+    "priceMin": 25000,
     "priceMax": 50000,
-    "priceLabel": "50,000원",
-    "duration": "택시 20분 / 직접운전 40분",
+    "priceLabel": "25,000 ~ 50,000원 (정비 50% 할인)",
+    "duration": "택시 20분 / 직접운전 40분 (12/8~13 30분)",
     "licenseRequired": false,
     "reservationRequired": true,
     "winterAvailable": true,
     "indoor": false,
-    "seasonNote": "연중 운영 (월요일 휴무)",
+    "seasonNote": "연중 운영 (12/8~13 정비로 A코스 단독 · 50% 할인)",
     "vehiclesOrGear": ["BMW X5 xDrive 40i M Sport"],
     "vehiclePricing": [
       { "model": "BMW X5 xDrive 40i M Sport (오프로드 택시)", "price": "50,000원", "note": "20분 동승 · 면허 불필요" },
-      { "model": "BMW X5 xDrive 40i M Sport (오프로드 직접운전)", "price": "50,000원", "note": "40분 주행 · 면허 필요" }
+      { "model": "BMW X5 xDrive 40i M Sport (오프로드 직접운전)", "price": "25,000 ~ 50,000원", "note": "12/8~13 정비 50% 할인 (30분) / 평상시 40분" }
     ],
     "vehicleTags": ["suv_offroad"],
     "summary": "급경사·수로·통나무·사면 주행 등 평소 도로에서 절대 겪을 수 없는 오프로드 장애물을 X5 xDrive 40i M Sport로 돌파하는 체험.",
-    "tips": "트랙 택시보다 가족·아이와 함께 타기 좋고, 같은 5만 원으로 직접 운전(40분) 또는 택시 동승(20분)을 고를 수 있습니다.",
-    "bookingUrl": "https://driving-center.bmw.co.kr/useAmount/view",
-    "loginRequiredToCheckSeats": true
+    "tips": "12/8(화)~12/13(일) 동안은 정비로 A코스 모듈만 운영되며 이용료 50% 할인(2.5만 원, 30분)이 적용됩니다!",
+    "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/schedules/view",
+    "loginRequiredToCheckSeats": true,
+    "liveStatus": "available",
+    "liveStatusLabel": "12/8~13 정비 50% 할인 · 12/09 확인"
   },
   {
     "id": "hmg-taean-n-drift-taxi",
@@ -76,9 +78,9 @@
     "duration": "20 ~ 30분",
     "licenseRequired": false,
     "reservationRequired": true,
-    "winterAvailable": true,
+    "winterAvailable": false,
     "indoor": false,
-    "seasonNote": "2026년 12/4~6 운영 공지 확인 (월별 공지)",
+    "seasonNote": "12/6 운영 종료 · 동계 휴장 (차기 시즌 공지 대기)",
     "vehiclesOrGear": [
       "아이오닉 5 N (N 드리프트·서킷)",
       "아반떼 N · EV6 GT (서킷·하이스피드)",
@@ -92,11 +94,11 @@
     ],
     "vehicleTags": ["ioniq_n", "avante_n", "genesis_kia", "suv_offroad"],
     "summary": "국내 드라이빙 체험 중 가성비 끝판왕! 아이오닉 5 N, 아반떼 N, EV6 GT, 타스만 픽업트럭까지 태안 8개 코스에서 프로 옆자리에 동승.",
-    "tips": "블루멤버스/기아멤버스 포인트 결제 지원. 태안 센터는 현금 없는 매장으로 운영됩니다.",
-    "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1514",
+    "tips": "12/6 시즌 종료 후 동계 휴장에 돌입했습니다. 겨울철 N 택시는 인제스피디움 N 택시(12월·2027년 1월 운영)를 이용해 보세요!",
+    "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
     "loginRequiredToCheckSeats": true,
-    "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12/02 11:47 확인)"
+    "liveStatus": "off_season",
+    "liveStatusLabel": "동계 휴장 · 예약불가 (12/09 확인)"
   },
   {
     "id": "hmg-inje-n-taxi",
@@ -114,7 +116,7 @@
     "reservationRequired": true,
     "winterAvailable": true,
     "indoor": false,
-    "seasonNote": "2026년 12월 & 2027년 1월 금·토·일 운영 확정 (1월분 12/7 13:00 오픈!)",
+    "seasonNote": "2026년 12월 & 2027년 1월 금·토·일 정상 운영 (1월분 예매 오픈 완료!)",
     "vehiclesOrGear": [
       "아반떼 N (70,000원)",
       "아이오닉 6 N (80,000원)",
@@ -127,11 +129,11 @@
     ],
     "vehicleTags": ["ioniq_n", "avante_n"],
     "summary": "고저차 54m 국제 공인 서킷 인제스피디움에서 아반떼 N·아이오닉 6 N·아이오닉 5 N을 프로와 함께 타는 겨울철 대표 트랙 체험.",
-    "tips": "1인 예약 기준 최대 3인까지 동승 가능하며, 추가 탑승 시 1인당 5,000원만 추가됩니다! 2027년 1월 티켓은 12월 7일(월) 13:00 오픈.",
+    "tips": "1인 예약 기준 최대 3인까지 동승 가능하며 추가 1인당 5,000원! 12/09 조회 기준 12월 잔여일 및 2027년 1월 전 날짜(14일) 모두 일자별 9~11매 여유 있습니다.",
     "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (서킷·드리프트 잔여)"
+    "liveStatusLabel": "예약가능 (12월·2027.01 잔여 여유 · 12/09 확인)"
   },
   {
     "id": "bmw-m-drift",
@@ -162,7 +164,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (M Drift Ⅲ 오픈 · 12/02 확인)"
+    "liveStatusLabel": "예약가능 (12월~2027.01 · 12/09 확인)"
   },
   {
     "id": "hmg-n-drift-lv1",
@@ -178,20 +180,20 @@
     "duration": "3시간 30분",
     "licenseRequired": true,
     "reservationRequired": true,
-    "winterAvailable": true,
+    "winterAvailable": false,
     "indoor": false,
-    "seasonNote": "2026년 12/4~6 운영 공지 확인 (선수 수료 조건 있음)",
+    "seasonNote": "12/6 운영 종료 · 동계 휴장 (선수 수료 조건 있음)",
     "vehiclesOrGear": ["아이오닉 5 N (N 드리프트 옵티마이저)"],
     "vehiclePricing": [
       { "model": "아이오닉 5 N (N 드리프트 레벨 1)", "price": "500,000원", "note": "3시간 30분 · 젖은 노면 원선회/8자" }
     ],
     "vehicleTags": ["ioniq_n"],
     "summary": "젖은 노면에서 아이오닉 5 N의 즉각적인 토크와 N 드리프트 옵티마이저를 활용해 원선회·8자 드리프트를 배우는 고성능 전문 교육.",
-    "tips": "HMG 레벨 3 수료 또는 타 브랜드 드리프트 수료 조건이 있으니 입문자라면 HMG 레벨 1부터 시작해 보세요.",
-    "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1514",
+    "tips": "12/6 운영 종료 후 태안 동계 휴장 중입니다. 차기 시즌 오픈 전까지 인제스피디움 아이오닉 5 N 드리프트 택시로 먼저 감각을 체험해 보세요.",
+    "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
     "loginRequiredToCheckSeats": true,
-    "liveStatus": "sold_out",
-    "liveStatusLabel": "12월 매진 (레벨1·2 마감)"
+    "liveStatus": "off_season",
+    "liveStatusLabel": "동계 휴장 · 예약불가 (12/09 확인)"
   },
   {
     "id": "amg-discover",
@@ -278,7 +280,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (추천 신규 · 12/02 확인)"
+    "liveStatusLabel": "예약가능 (2027.01 신정 포함 · 12/09 확인)"
   },
   {
     "id": "bmw-night-drive",
@@ -296,18 +298,18 @@
     "reservationRequired": true,
     "winterAvailable": true,
     "indoor": false,
-    "seasonNote": "12월 야간 트랙 운영 확인 (12/08~31)",
+    "seasonNote": "12월~2027년 1월 야간 트랙 운영 확인",
     "vehiclesOrGear": ["BMW M", "BMW 일반 · BEV 모델 (차종 선택)"],
     "vehiclePricing": [
       { "model": "BMW 일반 · BEV / M 모델 선택", "price": "130,000 ~ 180,000원", "note": "80분 · 야간 서킷 주행" }
     ],
     "vehicleTags": ["bmw_m"],
     "summary": "해가 진 뒤 조명이 켜진 영종도 서킷을 직접 달리는 색다른 야간 트랙 주행 프로그램! 겨울철엔 해가 일찍 져 더욱 특별한 분위기를 즐길 수 있습니다.",
-    "tips": "주말(12/12 토요일 등)에도 예약 가능 상태로 열려 있습니다. BMW 로그인 후 일자별 예약에서 확인하세요.",
+    "tips": "주말(12/12, 1/2 토요일 등)에도 예약 가능 상태로 열려 있습니다. BMW 로그인 후 일자별 예약에서 확인하세요.",
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/schedules/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12/08~31 · 12/02 확인)"
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/09 확인)"
   },
   {
     "id": "bmw-starter-pack",
@@ -325,7 +327,7 @@
     "reservationRequired": true,
     "winterAvailable": true,
     "indoor": false,
-    "seasonNote": "연중 운영 (월요일 휴무)",
+    "seasonNote": "연중 운영 (동절기 12~2월 다이내믹 코스 대체 운영)",
     "vehiclesOrGear": ["BMW M", "BMW BEV", "MINI · MINI JCW"],
     "vehiclePricing": [
       { "model": "BMW BEV / BMW M (Starter Pack)", "price": "200,000 ~ 240,000원", "note": "3시간 40분" },
@@ -334,11 +336,11 @@
     ],
     "vehicleTags": ["bmw_m", "mini"],
     "summary": "긴급 제동·슬라럼·서킷 주행까지 정석으로 배우는 스타터팩과, MINI JCW 특화 스타터팩, M 입문자용 First M까지 차종별 선택 가능.",
-    "tips": "M 코어(60~65만 원)가 부담스럽다면 22~24만 원대의 First M이나 18만 원 MINI 스타터팩으로 시작해 보세요.",
+    "tips": "동절기(12~2월)에는 다이내믹 코스의 킥 플레이트·워터월 회피가 긴급회피 및 제동으로 대체 운영됩니다. 2027년 1월(신정 포함) 예약 오픈 완료!",
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12/08~31 · 12/02 확인)"
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/09 확인)"
   },
   {
     "id": "bmw-m-core",
@@ -356,7 +358,7 @@
     "reservationRequired": true,
     "winterAvailable": true,
     "indoor": false,
-    "seasonNote": "연중 운영 (월요일 휴무)",
+    "seasonNote": "연중 운영 (월요일 휴무 · 2027.01 오픈)",
     "vehiclesOrGear": ["BMW M2", "BMW M3", "BMW M4"],
     "vehiclePricing": [
       { "model": "BMW M2 ~ M4 (M Core)", "price": "600,000 ~ 650,000원", "note": "4시간 · 본격 스포츠 주행" },
@@ -368,7 +370,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12/08~31 · 12/02 확인)"
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/09 확인)"
   },
   {
     "id": "hmg-level-1",
@@ -384,22 +386,22 @@
     "duration": "2시간 30분",
     "licenseRequired": true,
     "reservationRequired": true,
-    "winterAvailable": true,
+    "winterAvailable": false,
     "indoor": false,
-    "seasonNote": "현대 13만 / 기아 12만 / 제네시스 13만 (12/4~6 운영)",
+    "seasonNote": "12/6 운영 종료 · 동계 휴장 (현대 13만 / 기아 12만 / 제네시스 13만)",
     "vehiclesOrGear": ["아반떼 N", "아이오닉 5 N", "기아 EV6 GT", "제네시스 G70"],
     "vehiclePricing": [
-      { "model": "현대 (아반떼 N · 아이오닉 5 N 등)", "price": "130,000원", "note": "12월 매진" },
-      { "model": "기아 (EV6 GT 등)", "price": "120,000원", "note": "12월 예약가능" },
-      { "model": "제네시스 (G70 등)", "price": "130,000원", "note": "12월 매진" }
+      { "model": "현대 (아반떼 N · 아이오닉 5 N 등)", "price": "130,000원", "note": "동계 휴장 (예약불가)" },
+      { "model": "기아 (EV6 GT 등)", "price": "120,000원", "note": "동계 휴장 (예약불가)" },
+      { "model": "제네시스 (G70 등)", "price": "130,000원", "note": "동계 휴장 (예약불가)" }
     ],
     "vehicleTags": ["avante_n", "ioniq_n", "genesis_kia"],
     "summary": "국내 3사(현대·기아·제네시스) 대표 스포츠 모델로 기초 주행 자세, 긴급 회피, 마른 노면 서킷 주행까지 체계적으로 배우는 최고의 입문 코스.",
-    "tips": "블루멤버스/기아멤버스 포인트 결제 가능! 현재 12월 기준 기아 레벨 1(12만 원)은 예약 가능합니다.",
-    "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1514",
+    "tips": "12/6 마지막 공지 운영일이 종료되어 태안 센터는 동계 휴장에 들어갔습니다. 차기 시즌 일정 공지를 기다려 주세요!",
+    "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
     "loginRequiredToCheckSeats": true,
-    "liveStatus": "partial",
-    "liveStatusLabel": "기아 예약가능 · 현대/제네시스 매진"
+    "liveStatus": "off_season",
+    "liveStatusLabel": "동계 휴장 · 예약불가 (12/09 확인)"
   },
   {
     "id": "motorstudio-seoul-exhibit",
