@@ -958,12 +958,6 @@ export default function CircuitHero3D() {
             <span className="text-rose-600">체험·가격·일정</span>을 한눈에.
           </h1>
         </div>
-
-        <p className="max-w-md text-xs leading-relaxed text-slate-500 sm:text-sm">
-          실제 GPS · 고저차 · 1:1 미터 스케일(트랙 폭 {activeCircuit.trackWidthMeters}m,
-          차량 {activeCarMeta.lengthMeters}m)로 구현된 국내 4개 서킷을 직접 돌려보고
-          실차 시점으로 체험해 보세요.
-        </p>
       </div>
 
       {/* Large Full-Width Interactive 1:1 Scale 3D Circuit Stage */}
@@ -971,11 +965,7 @@ export default function CircuitHero3D() {
         {/* Top Overlay: Circuit Info + Camera Mode Switch + Live Telemetry */}
         <div className="relative z-10 flex flex-wrap items-center justify-between gap-2 px-4 pt-4 sm:px-6">
           <div className="flex flex-wrap items-center gap-2">
-            <div className="flex items-center gap-2 rounded-full border border-slate-200/90 bg-white/95 px-3.5 py-1.5 shadow-2xs backdrop-blur-xs">
-              <span
-                className="size-2 rounded-full animate-pulse"
-                style={{ backgroundColor: activeCircuit.accentHex }}
-              />
+            <div className="flex items-center gap-1.5 rounded-full border border-slate-200/90 bg-white/95 px-3.5 py-1.5 shadow-2xs backdrop-blur-xs">
               <span className="text-xs font-bold text-slate-900">
                 {activeCircuit.name}
               </span>

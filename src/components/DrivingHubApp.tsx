@@ -231,7 +231,7 @@ export default function DrivingHubApp({
               </p>
             </div>
             <p className="rounded-xl bg-rose-50 p-3 text-rose-900">
-              💡 <strong>추천 운영 흐름:</strong> PC에서 <code>browser-use</code>{" "}
+              <strong>추천 운영 흐름:</strong> PC에서 <code>browser-use</code>{" "}
               나 <code>ego-browser</code>로 새 일정/가격을 뽑아 JSON에 붙인 뒤
               GitHub에 올리면 <strong>Vercel이 자동으로 배포</strong>합니다!
             </p>

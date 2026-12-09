@@ -149,15 +149,12 @@ export default function IntegratedCalendar({
                 key={cat}
                 type="button"
                 onClick={() => toggleCategory(cat)}
-                className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
+                className={`inline-flex items-center rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
                   isOn
                     ? meta.pill
                     : "border-slate-200 bg-slate-50 text-slate-400 line-through"
                 }`}
               >
-                <span
-                  className={`size-2 rounded-full ${isOn ? meta.dot : "bg-slate-300"}`}
-                />
                 {meta.label}
               </button>
             );
@@ -332,9 +329,8 @@ export default function IntegratedCalendar({
                     >
                       <div className="flex flex-wrap items-center justify-between gap-1.5">
                         <span
-                          className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold ${meta.pill}`}
+                          className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-semibold ${meta.pill}`}
                         >
-                          <span className={`size-1.5 rounded-full ${meta.dot}`} />
                           {meta.label}
                         </span>
                         {evt.isVerifiedNotice ? (

@@ -36,57 +36,47 @@ import {
   Lock,
   MapPin,
   Search,
-  Snowflake,
   Sparkles,
   Unlock,
 } from "lucide-react";
 
 const TAG_META: Record<
   ExperienceTag | "all",
-  { label: string; emoji: string; pillClass: string }
+  { label: string; pillClass: string }
 > = {
   all: {
     label: "전체 보기",
-    emoji: "🏁",
     pillClass: "bg-slate-900 text-white border-slate-900",
   },
   taxi: {
     label: "프로 옆자리 (택시)",
-    emoji: "🚕",
     pillClass: "bg-rose-600 text-white border-rose-600",
   },
   drift: {
     label: "드리프트",
-    emoji: "💨",
     pillClass: "bg-blue-600 text-white border-blue-600",
   },
   track: {
     label: "서킷 입문 · 트랙",
-    emoji: "🏎️",
     pillClass: "bg-slate-800 text-white border-slate-800",
   },
   free: {
     label: "예약 없이 · 무료",
-    emoji: "🎁",
     pillClass: "bg-emerald-600 text-white border-emerald-600",
   },
 };
 
-const BRAND_STYLE: Record<BrandKey, { dot: string; badge: string }> = {
+const BRAND_STYLE: Record<BrandKey, { badge: string }> = {
   bmw: {
-    dot: "bg-blue-600",
     badge: "border-blue-200 bg-blue-50 text-blue-700",
   },
   amg: {
-    dot: "bg-rose-600",
     badge: "border-rose-200 bg-rose-50 text-rose-700",
   },
   hyundai: {
-    dot: "bg-sky-600",
     badge: "border-sky-200 bg-sky-50 text-sky-700",
   },
   motorstudio: {
-    dot: "bg-emerald-600",
     badge: "border-emerald-200 bg-emerald-50 text-emerald-700",
   },
 };
@@ -206,13 +196,12 @@ export default function ProgramExplorer({
                   key={key}
                   type="button"
                   onClick={() => onChangeTag(key)}
-                  className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
+                  className={`inline-flex items-center rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
                     active
                       ? `${meta.pillClass} shadow-xs`
                       : "border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50"
                   }`}
                 >
-                  <span>{meta.emoji}</span>
                   <span>{meta.label}</span>
                 </button>
               );
@@ -347,9 +336,8 @@ export default function ProgramExplorer({
                 <CardHeader className="space-y-2.5 pb-3">
                   <div className="flex items-center justify-between gap-2">
                     <span
-                      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${bStyle.badge}`}
+                      className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${bStyle.badge}`}
                     >
-                      <span className={`size-1.5 rounded-full ${bStyle.dot}`} />
                       {program.brandLabel}
                     </span>
 
@@ -358,7 +346,7 @@ export default function ProgramExplorer({
                         variant="secondary"
                         className="bg-slate-100 text-[11px] font-medium text-slate-600"
                       >
-                        {tagMeta.emoji} {tagMeta.label}
+                        {tagMeta.label}
                       </Badge>
                     </div>
                   </div>
@@ -376,16 +364,6 @@ export default function ProgramExplorer({
                       <Clock className="size-3.5 text-slate-400" />
                       {program.duration}
                     </span>
-                    <span className="inline-flex items-center gap-1">
-                      {program.winterAvailable ? (
-                        <>
-                          <Snowflake className="size-3.5 text-sky-500" />
-                          <span className="text-sky-700">겨울 가능</span>
-                        </>
-                      ) : (
-                        <span className="text-amber-700">4~11월 시즌제</span>
-                      )}
-                    </span>
                   </div>
                 </CardHeader>
 
@@ -396,7 +374,7 @@ export default function ProgramExplorer({
 
                   {program.liveStatus && program.liveStatusLabel && (
                     <div
-                      className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[11px] font-semibold ${
+                      className={`inline-flex items-center rounded-lg border px-2.5 py-1 text-[11px] font-semibold ${
                         program.liveStatus === "available"
                           ? "border-emerald-200 bg-emerald-50 text-emerald-700"
                           : program.liveStatus === "partial"
@@ -406,17 +384,6 @@ export default function ProgramExplorer({
                               : "border-slate-200 bg-slate-100 text-slate-600"
                       }`}
                     >
-                      <span
-                        className={`size-1.5 rounded-full ${
-                          program.liveStatus === "available"
-                            ? "bg-emerald-500"
-                            : program.liveStatus === "partial"
-                              ? "bg-amber-500"
-                              : program.liveStatus === "sold_out"
-                                ? "bg-rose-500"
-                                : "bg-slate-400"
-                        }`}
-                      />
                       {program.liveStatusLabel}
                     </div>
                   )}
@@ -520,7 +487,6 @@ export default function ProgramExplorer({
                     {activeProgram.brandLabel}
                   </span>
                   <Badge variant="secondary" className="text-[11px]">
-                    {TAG_META[activeProgram.commonTag].emoji}{" "}
                     {TAG_META[activeProgram.commonTag].label}
                   </Badge>
                 </div>
@@ -632,8 +598,9 @@ export default function ProgramExplorer({
 
                 {activeVenue && (
                   <div className="rounded-xl border border-slate-200 bg-white p-3.5">
-                    <h4 className="font-semibold text-slate-900">
-                      📍 {activeVenue.name}
+                    <h4 className="inline-flex items-center gap-1.5 font-semibold text-slate-900">
+                      <MapPin className="size-3.5 text-slate-400" />
+                      {activeVenue.name}
                     </h4>
                     <p className="mt-1 text-slate-600">{activeVenue.address}</p>
                     <p className="mt-0.5 text-slate-500">

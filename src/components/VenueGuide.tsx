@@ -18,7 +18,6 @@ import {
   Gift,
   MapPin,
   ParkingCircle,
-  Snowflake,
 } from "lucide-react";
 
 const KIND_LABELS: Record<VenueKind | "all", string> = {
@@ -110,17 +109,6 @@ export default function VenueGuide({ venues }: VenueGuideProps) {
                     {venue.region}
                   </Badge>
                 </div>
-
-                {venue.winterOpen ? (
-                  <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-sky-700">
-                    <Snowflake className="size-3" />
-                    {venue.indoor ? "실내 · 사계절" : "겨울 운영"}
-                  </span>
-                ) : (
-                  <span className="text-[11px] font-semibold text-amber-700">
-                    동계 휴장 (4~11월)
-                  </span>
-                )}
               </div>
 
               <CardTitle className="text-base font-bold text-slate-950">
