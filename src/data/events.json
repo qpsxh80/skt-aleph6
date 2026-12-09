@@ -1,0 +1,662 @@
+[
+  {
+    "id": "evt-2026-12-01-amg-offseason",
+    "date": "2026-12-01",
+    "title": "AMG 스피드웨이 2026 시즌 종료 · 동계 휴장 돌입",
+    "category": "center_schedule",
+    "brand": "amg",
+    "region": "경기",
+    "venueId": "amg-speedway",
+    "timeLabel": "12월 ~ 3월 휴장",
+    "vehicles": [
+      "AMG GT",
+      "AMG SL",
+      "Compact AMG",
+      "G 63 AMG"
+    ],
+    "description": "용인 AMG 스피드웨이 2026 시즌(4~11월)이 마감되었습니다. 네이버 예약에 보이는 '2027-01-01 0원 티켓'은 정보 미리보기용 미운영 티켓이므로 예매 시 자동 취소됩니다.",
+    "url": "https://booking.naver.com/booking/12/bizes/1084782/items/5675909",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-03-hmg-taean-scenic",
+    "date": "2026-12-03",
+    "title": "태안 HMG 드라이빙 익스피리언스 운영 (시닉 드라이브)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "충남",
+    "venueId": "hmg-taean",
+    "timeLabel": "공식 12월 운영일",
+    "vehicles": [
+      "아이오닉 5 N",
+      "아반떼 N",
+      "제네시스"
+    ],
+    "description": "태안 HMG 드라이빙 익스피리언스 센터 12월 공식 운영일입니다. 시닉 드라이브 및 퍼포먼스 시닉 드라이브가 운영됩니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1514",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-04-hmg-taean",
+    "date": "2026-12-04",
+    "title": "태안 HMG 12월 정규 프로그램 운영 (레벨1·2 / N 드리프트 / 택시)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "충남",
+    "venueId": "hmg-taean",
+    "timeLabel": "12/4(금) ~ 12/6(일)",
+    "vehicles": [
+      "아이오닉 5 N",
+      "아반떼 N",
+      "EV6 GT",
+      "G70",
+      "타스만"
+    ],
+    "description": "베이직 드라이브, 레벨 1·2, N 드리프트 레벨 1, 타스만 익스피리언스 및 서킷·오프로드·N 드리프트 택시가 모두 운영됩니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1514",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-04-inje-ntaxi",
+    "date": "2026-12-04",
+    "title": "인제스피디움 N 택시 12월 1주차 운영 (금)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "공식 운영일",
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ],
+    "description": "인제스피디움 N 서킷 택시(아반떼 N 7만 / 아이오닉 6 N 8만) 및 N 드리프트 택시(아이오닉 5 N 8만) 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-05-hmg-taean",
+    "date": "2026-12-05",
+    "title": "태안 HMG 주말 풀 프로그램 (주니어 드라이빙 포함)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "충남",
+    "venueId": "hmg-taean",
+    "timeLabel": "주말 운영",
+    "vehicles": [
+      "아이오닉 5 N",
+      "아반떼 N",
+      "EV6 GT",
+      "G70",
+      "타스만"
+    ],
+    "description": "레벨 1·2, N 드리프트 레벨 1(오전)/레벨 2(오후), 타스만, 각종 택시 프로그램 및 주말 전용 HMG 주니어 드라이빙이 운영됩니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1514",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-05-inje-ntaxi",
+    "date": "2026-12-05",
+    "title": "인제스피디움 N 택시 운영 (토)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "vehicles": [
+      "아반떼 N",
+      "아이오닉 6 N",
+      "아이오닉 5 N"
+    ],
+    "description": "인제스피디움 N 서킷 택시 및 N 드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-06-hmg-taean",
+    "date": "2026-12-06",
+    "title": "태안 HMG 12월 마지막 공지 운영일 (일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "충남",
+    "venueId": "hmg-taean",
+    "timeLabel": "주말 운영",
+    "vehicles": [
+      "아이오닉 5 N",
+      "아반떼 N",
+      "EV6 GT",
+      "타스만"
+    ],
+    "description": "11~12월 운영 공지 기준 태안 센터 마지막 일정입니다. N 드리프트 레벨 1·2, 각종 택시, 주니어 드라이빙 운영.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1514",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-06-inje-ntaxi",
+    "date": "2026-12-06",
+    "title": "인제스피디움 N 택시 운영 (일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "vehicles": [
+      "아반떼 N",
+      "아이오닉 6 N",
+      "아이오닉 5 N"
+    ],
+    "description": "인제스피디움 N 서킷 택시 및 N 드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-07-inje-jan-ticket-open",
+    "date": "2026-12-07",
+    "title": "[공식 티켓 오픈] 2027년 1월 인제스피디움 N 택시 예매 시작!",
+    "category": "booking_open",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "13:00 오픈",
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ],
+    "description": "2027년 1월(1/2~1/31 금·토·일) 인제스피디움 N 서킷 택시(아반떼 N 7만 / 아이오닉 6 N 8만) 및 N 드리프트 택시(아이오닉 5 N 8만) 공식 티켓 오픈일입니다!",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-07-motorstudio-closed",
+    "date": "2026-12-07",
+    "title": "현대 모터스튜디오 서울 12월 정기 휴관일",
+    "category": "motorstudio",
+    "brand": "motorstudio",
+    "region": "서울",
+    "venueId": "motorstudio-seoul",
+    "timeLabel": "종일 휴관 (첫째 월요일)",
+    "description": "매월 첫째 주 월요일 정기 휴관일입니다. 화요일부터 전시·오토 라이브러리(09:00~21:00 무료) 및 시승(10:00~20:00)이 정상 운영됩니다.",
+    "url": "https://motorstudio.hyundai.com/seoul/cotn/at/utzInfo.do?strgCd=02",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-08-bmw-open",
+    "date": "2026-12-08",
+    "endDate": "2026-12-31",
+    "title": "BMW 드라이빙 센터 12월 예약 가능 기간 (12/8~31 · 월요일 휴무)",
+    "category": "center_schedule",
+    "brand": "bmw",
+    "region": "인천",
+    "venueId": "bmw-yeongjong",
+    "timeLabel": "화~일 운영 (12/25 성탄절 포함)",
+    "vehicles": [
+      "BMW M5",
+      "M4 · M3 Competition",
+      "iX3 50 xDrive",
+      "M2",
+      "MINI JCW"
+    ],
+    "description": "ego-browser 실시간 조회(12/02) 기준, 12/8~13, 12/15~20, 12/22~27(성탄절 포함), 12/29~31 예약 가능! M Taxi, iX3 Discovery, Night Drive, Starter Pack, M Core 등 13개 프로그램 오픈 중.",
+    "url": "https://driving-center.bmw.co.kr/orders/programs/schedules/view",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2026-12-11-inje-ntaxi",
+    "date": "2026-12-11",
+    "title": "인제스피디움 N 택시 12월 2주차 운영 (금)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "공식 운영일",
+    "description": "인제스피디움 N 서킷 택시 및 N 드리프트 택시 공식 운영일입니다 (12/11~13 금·토·일 운영).",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2026-12-12-inje-ntaxi",
+    "date": "2026-12-12",
+    "title": "인제스피디움 N 택시 운영 (토)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷 택시 및 N 드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2026-12-13-inje-ntaxi",
+    "date": "2026-12-13",
+    "title": "인제스피디움 N 택시 운영 (일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷 택시 및 N 드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2026-12-15-motorstudio-science-end",
+    "date": "2026-12-15",
+    "title": "현대 모터스튜디오 서울 5F 'Have Fun with Science' 특별전 마감일",
+    "category": "motorstudio",
+    "brand": "motorstudio",
+    "region": "서울",
+    "venueId": "motorstudio-seoul",
+    "timeLabel": "09:00 ~ 21:00 (마지막 날)",
+    "description": "2026.10.06부터 5층에서 열린 체험형 과학관 팝업 전시의 마지막 날입니다. 이후 5F HMS Club Lounge 서비스가 재개될 예정입니다.",
+    "url": "https://motorstudio.hyundai.com/seoul/cotn/at/utzInfo.do?strgCd=02",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "엘란트라 N TCR",
+      "아반떼 N",
+      "디 올 뉴 투싼"
+    ]
+  },
+  {
+    "id": "evt-2026-12-18-inje-ntaxi",
+    "date": "2026-12-18",
+    "title": "인제스피디움 N 택시 12월 3주차 운영 (금)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "공식 운영일",
+    "description": "인제스피디움 N 서킷 택시 및 N 드리프트 택시 공식 운영일입니다 (12/18~20 금·토·일 운영).",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2026-12-19-inje-ntaxi",
+    "date": "2026-12-19",
+    "title": "인제스피디움 N 택시 운영 (토)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷 택시 및 N 드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2026-12-20-inje-ntaxi",
+    "date": "2026-12-20",
+    "title": "인제스피디움 N 택시 운영 (일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷 택시 및 N 드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2026-12-25-christmas",
+    "date": "2026-12-25",
+    "title": "성탄절 안내 · 인제 N 택시 미운영 / 모터스튜디오 정상 개관",
+    "category": "motorstudio",
+    "brand": "motorstudio",
+    "region": "서울",
+    "venueId": "motorstudio-seoul",
+    "timeLabel": "모터스튜디오 09:00~21:00",
+    "description": "인제스피디움 N 택시는 성탄절 미운영입니다. 대신 현대 모터스튜디오 서울(강남)의 크리스마스 트리 일루미네이션(18:00~06:00)과 무료 전시를 방문해 보세요!",
+    "url": "https://motorstudio.hyundai.com/seoul/cotn/at/utzInfo.do?strgCd=02",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "엘란트라 N TCR",
+      "아반떼 N",
+      "디 올 뉴 투싼"
+    ]
+  },
+  {
+    "id": "evt-2026-12-26-inje-ntaxi",
+    "date": "2026-12-26",
+    "title": "인제스피디움 N 택시 연말 주말 운영 (토)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "2026년 마지막 주말 인제스피디움 N 서킷·드리프트 택시 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2026-12-27-inje-ntaxi",
+    "date": "2026-12-27",
+    "title": "인제스피디움 N 택시 2026년 마지막 운영일 (일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "2026년 인제스피디움 N 택시 마지막 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1517",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-01-newyear",
+    "date": "2027-01-01",
+    "title": "[신정 휴관·주의] 모터스튜디오·인제 미운영 / AMG 0원 미리보기 주의",
+    "category": "motorstudio",
+    "brand": "motorstudio",
+    "region": "서울",
+    "venueId": "motorstudio-seoul",
+    "timeLabel": "신정 휴관",
+    "description": "현대 모터스튜디오 서울과 인제 N 택시는 신정 휴관입니다. 네이버 예약의 AMG '2027-01-01 0원 티켓'은 정보 미리보기용 미운영 티켓이므로 예매 시 자동 취소됩니다.",
+    "url": "https://booking.naver.com/booking/12/bizes/1084782/items/5675909",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2027-01-02-inje-ntaxi",
+    "date": "2027-01-02",
+    "title": "2027년 인제스피디움 N 택시 새해 첫 운영 (토)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "공식 1월 운영일",
+    "description": "2027년 1월 인제스피디움 N 서킷 택시(아반떼 N 7만 / 아이오닉 6 N 8만) 및 N 드리프트 택시(아이오닉 5 N 8만) 첫 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-03-inje-ntaxi",
+    "date": "2027-01-03",
+    "title": "인제스피디움 N 택시 운영 (일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "2027년 1월 1주차 인제스피디움 N 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-04-motorstudio-closed",
+    "date": "2027-01-04",
+    "title": "현대 모터스튜디오 서울 1월 정기 휴관일",
+    "category": "motorstudio",
+    "brand": "motorstudio",
+    "region": "서울",
+    "venueId": "motorstudio-seoul",
+    "timeLabel": "종일 휴관 (첫째 월요일)",
+    "description": "매월 첫째 주 월요일 정기 휴관일입니다.",
+    "url": "https://motorstudio.hyundai.com/seoul/cotn/at/utzInfo.do?strgCd=02",
+    "isVerifiedNotice": true
+  },
+  {
+    "id": "evt-2027-01-08-inje-ntaxi",
+    "date": "2027-01-08",
+    "title": "인제스피디움 N 택시 1월 2주차 운영 (금~일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "1/8(금) ~ 1/10(일)",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-09-inje-ntaxi",
+    "date": "2027-01-09",
+    "title": "인제스피디움 N 택시 운영 (토)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-10-inje-ntaxi",
+    "date": "2027-01-10",
+    "title": "인제스피디움 N 택시 운영 (일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-15-inje-ntaxi",
+    "date": "2027-01-15",
+    "title": "인제스피디움 N 택시 1월 3주차 운영 (금~일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "1/15(금) ~ 1/17(일)",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-16-inje-ntaxi",
+    "date": "2027-01-16",
+    "title": "인제스피디움 N 택시 운영 (토)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-17-inje-ntaxi",
+    "date": "2027-01-17",
+    "title": "인제스피디움 N 택시 운영 (일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-22-inje-ntaxi",
+    "date": "2027-01-22",
+    "title": "인제스피디움 N 택시 1월 4주차 운영 (금~일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "1/22(금) ~ 1/24(일)",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-23-inje-ntaxi",
+    "date": "2027-01-23",
+    "title": "인제스피디움 N 택시 운영 (토)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-24-inje-ntaxi",
+    "date": "2027-01-24",
+    "title": "인제스피디움 N 택시 운영 (일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-29-inje-ntaxi",
+    "date": "2027-01-29",
+    "title": "인제스피디움 N 택시 1월 5주차 운영 (금~일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "1/29(금) ~ 1/31(일)",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-30-inje-ntaxi",
+    "date": "2027-01-30",
+    "title": "인제스피디움 N 택시 운영 (토)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "인제스피디움 N 서킷·드리프트 택시 공식 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  },
+  {
+    "id": "evt-2027-01-31-inje-ntaxi",
+    "date": "2027-01-31",
+    "title": "인제스피디움 N 택시 1월 마지막 운영일 (일)",
+    "category": "center_schedule",
+    "brand": "hyundai",
+    "region": "강원",
+    "venueId": "hmg-inje",
+    "timeLabel": "주말 운영",
+    "description": "2027년 1월 인제스피디움 N 택시 마지막 운영일입니다.",
+    "url": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "isVerifiedNotice": true,
+    "vehicles": [
+      "아반떼 N (7만)",
+      "아이오닉 6 N (8만)",
+      "아이오닉 5 N (8만)"
+    ]
+  }
+]

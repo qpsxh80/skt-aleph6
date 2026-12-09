@@ -1,0 +1,141 @@
+[
+  {
+    "id": "bmw-yeongjong",
+    "name": "BMW 드라이빙 센터",
+    "brand": "bmw",
+    "kind": "driving_center",
+    "region": "인천",
+    "address": "인천광역시 영종구 공항동로 136 BMW 드라이빙 센터",
+    "hours": "드라이빙 센터 09:00 ~ 18:00 / 올리버브라운 카페 10:00 ~ 18:00",
+    "closedDays": "매주 월요일, 설·추석 연휴 (주니어 캠퍼스는 월·화 휴무)",
+    "parking": "무료 주차 가능",
+    "noReservationPerks": "BMW·MINI 전시장 관람, 올리버브라운 카페&레스토랑, 주니어 캠퍼스(수~일 09:00~18:00, 실험실 1만/워크숍 1.2만/패키지 1.6만 원)",
+    "featuredVehicles": [
+      "BMW M5",
+      "M4 Competition M xDrive",
+      "M3 Competition M xDrive",
+      "BMW M2",
+      "iX3 50 xDrive",
+      "X5 xDrive 40i",
+      "MINI JCW"
+    ],
+    "highlights": [
+      "인천공항 인근 접근성 최상, 고객센터 080-700-8000",
+      "신규 프로그램 BMW iX3 Discovery(180분, 7만 원) 및 First M(2시간, 22~24만 원) 운영",
+      "택시(5~7만 원)부터 Night Drive·M 드리프트·오너스 트랙데이까지 국내 최다 라인업"
+    ],
+    "winterOpen": true,
+    "indoor": false,
+    "officialUrl": "https://driving-center.bmw.co.kr/",
+    "mapQuery": "BMW 드라이빙 센터 공항동로 136"
+  },
+  {
+    "id": "amg-speedway",
+    "name": "AMG 스피드웨이 (메르세데스-벤츠)",
+    "brand": "amg",
+    "kind": "driving_center",
+    "region": "경기",
+    "address": "경기도 용인시 처인구 포곡읍 유운리 325-15 (에버랜드로 199)",
+    "hours": "09:00 ~ 17:30 (시즌제 운영: 4월 ~ 11월)",
+    "closedDays": "동계 비수기 휴장 (12월 ~ 3월)",
+    "parking": "무료 주차 가능",
+    "noReservationPerks": "주말 동반권 구매 시 2층 AMG 라운지 점심 + 삼성 모빌리티 뮤지엄/호암미술관 투어 + 택시 동승",
+    "featuredVehicles": [
+      "Mercedes-AMG GT",
+      "Mercedes-AMG SL",
+      "Compact AMG",
+      "G 63 AMG"
+    ],
+    "highlights": [
+      "수도권(용인 에버랜드 인근)에서 만나는 실제 4.35km 정규 서킷",
+      "네이버 예약으로 로그인 없이 일정·잔여좌석 확인 가능",
+      "점심 식사와 Compact AMG · AMG GT · SL · G 63 AMG 등 고성능 라인업 시승"
+    ],
+    "winterOpen": false,
+    "indoor": false,
+    "officialUrl": "https://www.mercedes-benz.co.kr/passengercars/brand/amg-experience/discover.html",
+    "mapQuery": "AMG 스피드웨이 용인"
+  },
+  {
+    "id": "hmg-taean",
+    "name": "HMG 드라이빙 익스피리언스 센터",
+    "brand": "hyundai",
+    "kind": "driving_center",
+    "region": "충남",
+    "address": "충청남도 태안군 남면 기업도시로 1298 (한국테크노링 내)",
+    "hours": "월별 공식 운영 일정 공지 기준 (고객센터 1551-1298)",
+    "closedDays": "비운영일 및 동계 정비 기간 별도 공지",
+    "parking": "무료 주차 가능 (현금 없는 매장 운영)",
+    "noReservationPerks": "라운지 관람, 키즈 라운지, 현대·기아·제네시스 전시차 관람, 센터 투어 프로그램",
+    "featuredVehicles": [
+      "아이오닉 5 N",
+      "아반떼 N",
+      "EV6 GT",
+      "제네시스 G70",
+      "기아 타스만 (X-Pro)"
+    ],
+    "highlights": [
+      "현대·기아·제네시스 통합 체험, 국내 최대 규모 8개 주행 코스",
+      "아이오닉 5 N 드리프트 택시(4만 원)·레벨 1(12~13만 원) 등 가성비 최상",
+      "블루멤버스 / 기아멤버스 포인트 결제 지원"
+    ],
+    "winterOpen": true,
+    "indoor": false,
+    "officialUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
+    "mapQuery": "HMG 드라이빙 익스피리언스 센터 태안"
+  },
+  {
+    "id": "hmg-inje",
+    "name": "인제스피디움 (현대 N 택시)",
+    "brand": "hyundai",
+    "kind": "driving_center",
+    "region": "강원",
+    "address": "강원특별자치도 인제군 기린면 상하답로 130",
+    "hours": "매주 금·토·일 중심 월별 공지 운영 (고객센터 1644-3366)",
+    "closedDays": "월~목 및 명절·성탄절(12/25)·신정(1/1) 미운영",
+    "parking": "무료 주차 가능",
+    "noReservationPerks": "서킷 관람석·패독 구경, 클래식카 박물관(별도), 호텔·리조트 연계",
+    "featuredVehicles": [
+      "아반떼 N (서킷 택시)",
+      "아이오닉 6 N (서킷 택시)",
+      "아이오닉 5 N (드리프트 택시)"
+    ],
+    "highlights": [
+      "고저차 54m 국제 공인 서킷에서 즐기는 N 서킷 택시(아반떼 N 7만 / 아이오닉 6 N 8만) & N 드리프트 택시(아이오닉 5 N 8만)",
+      "2026년 12월 및 2027년 1월 동계 시즌에도 금·토·일 정상 운영!",
+      "1인 기준 최대 3인까지 동승 가능 (추가 1인당 5,000원)"
+    ],
+    "winterOpen": true,
+    "indoor": false,
+    "officialUrl": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
+    "mapQuery": "인제스피디움 상하답로 130"
+  },
+  {
+    "id": "motorstudio-seoul",
+    "name": "현대 모터스튜디오 서울 (강남)",
+    "brand": "motorstudio",
+    "kind": "motorstudio",
+    "region": "서울",
+    "address": "서울특별시 강남구 언주로 738 (도산공원 사거리)",
+    "hours": "전시·오토 라이브러리 09:00 ~ 21:00 / 시승 10:00 ~ 20:00 / 2F 폴바셋 평일 08:00~18:00 (주말 09:30~17:00)",
+    "closedDays": "매월 첫째 주 월요일, 신정(1/1), 설날·추석 당일 및 익일",
+    "parking": "멤버십 1시간 무료 / 시승·체험 2시간 무료 (초과 10분당 1,000원, 1일 최대 40,000원)",
+    "noReservationPerks": "일반 전시 관람(TCR 특별전·디 올 뉴 투싼/아반떼·크리스마스 트리 일루미네이션 18:00~06:00) 및 오토 라이브러리 완전 무료·예약 불필요",
+    "featuredVehicles": [
+      "엘란트라 N TCR (전시)",
+      "아반떼 N",
+      "디 올 뉴 투싼 / XRT",
+      "아이오닉 시리즈",
+      "제네시스 G90 · G80 · GV80"
+    ],
+    "highlights": [
+      "5F 특별 전시 'Have Fun with Science' (~2026.12.15까지) & 3F N 전시 공간 / 4F 다이캐스트월",
+      "전문 구루 무료 시승 5종(베이직·장거리·비기너·헤리티지 택시·시티 나이트 드라이브 19:00)",
+      "고객센터 1899-6611 (ARS 2번) · 비 오는 날·겨울철 실내 방문 최강"
+    ],
+    "winterOpen": true,
+    "indoor": true,
+    "officialUrl": "https://motorstudio.hyundai.com/seoul/cotn/at/utzInfo.do?strgCd=02",
+    "mapQuery": "현대 모터스튜디오 서울 언주로 738"
+  }
+]

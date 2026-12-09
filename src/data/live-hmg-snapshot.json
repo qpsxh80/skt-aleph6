@@ -1,0 +1,315 @@
+{
+  "fetchedAt": "2026-12-02T02:47:26.324Z",
+  "source": "ego-browser (logged-in HMG Driving Experience)",
+  "experienceCount": 0,
+  "pleasureCount": 34,
+  "programs": [
+    {
+      "category": "드라이빙 플레저",
+      "brand": "현대",
+      "name": "베이직 드라이브 Lite",
+      "status": "매진"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "기아",
+      "name": "베이직 드라이브 Lite",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "현대",
+      "name": "베이직 드라이브 Plus",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "기아",
+      "name": "베이직 드라이브 Plus",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "현대",
+      "name": "레벨 1",
+      "status": "매진"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "기아",
+      "name": "레벨 1",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "제네시스",
+      "name": "레벨 1",
+      "status": "매진"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "현대",
+      "name": "레벨 2",
+      "status": "매진"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "기아",
+      "name": "레벨 2",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "제네시스",
+      "name": "레벨 2",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "현대",
+      "name": "레벨 3",
+      "status": "예약불가"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "기아",
+      "name": "레벨 3",
+      "status": "예약불가"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "제네시스",
+      "name": "레벨 3",
+      "status": "예약불가"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "현대",
+      "name": "N 트랙 퍼포먼스",
+      "status": "예약불가"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "현대",
+      "name": "N 드리프트 레벨 1",
+      "status": "매진"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "현대",
+      "name": "N 드리프트 레벨 2",
+      "status": "매진"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "기아",
+      "name": "GT 퍼포먼스",
+      "status": "예약불가"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "기아",
+      "name": "타스만 익스피리언스",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "기아",
+      "name": "타스만 인텐시브",
+      "status": "예약불가"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "택시 드라이브 (태안)\n                            서킷 택시",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "택시 드라이브 (태안)\n                            N 드리프트 택시",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "택시 드라이브 (태안)\n                            하이 스피드 레이스 택시",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "택시 드라이브 (태안)\n                            오프로드 택시",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "택시 드라이브 (태안)\n                            패키지 택시",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "N 택시 (인제스피디움)\n                            인제N 서킷 택시",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "N 택시 (인제스피디움)\n                            인제N 드리프트 택시",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "HMG 시닉 드라이브\n                            시닉 드라이브",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "HMG 시닉 드라이브\n                            퍼포먼스 시닉 드라이브",
+      "status": "매진"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "HMG 캠핑 익스피리언스",
+      "status": "예약불가"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "주니어 드라이빙 익스피리언스\n                            주니어 메이킹 클래스 1",
+      "status": "매진"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "주니어 드라이빙 익스피리언스\n                            주니어 메이킹 클래스 2",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "주니어 드라이빙 익스피리언스\n                            주니어 AI 모빌리티 클래스",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "HMG 드라이빙 익스피리언스 센터 투어",
+      "status": "예약가능"
+    },
+    {
+      "category": "드라이빙 플레저",
+      "brand": "HMG",
+      "name": "SIM 드라이빙 익스피리언스",
+      "status": "예약불가"
+    }
+  ],
+  "calendarInfo": {
+    "months": [
+      "2026년 12"
+    ],
+    "openDays": [
+      {
+        "day": 3,
+        "dataDate": "",
+        "cls": "current-month active",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 4,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 5,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 6,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 11,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 12,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 13,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 18,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 19,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 20,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 26,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      },
+      {
+        "day": 27,
+        "dataDate": "",
+        "cls": "current-month",
+        "parentCls": "days",
+        "isDisabled": false,
+        "tag": "A"
+      }
+    ]
+  }
+}
