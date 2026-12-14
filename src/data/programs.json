@@ -32,7 +32,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/09 확인)"
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/14 확인)"
   },
   {
     "id": "bmw-offroad-taxi",
@@ -42,27 +42,27 @@
     "brandLabel": "BMW",
     "commonTag": "taxi",
     "region": "인천",
-    "priceMin": 25000,
+    "priceMin": 50000,
     "priceMax": 50000,
-    "priceLabel": "25,000 ~ 50,000원 (정비 50% 할인)",
-    "duration": "택시 20분 / 직접운전 40분 (12/8~13 30분)",
+    "priceLabel": "50,000원",
+    "duration": "택시 20분 / 직접운전 40분",
     "licenseRequired": false,
     "reservationRequired": true,
     "winterAvailable": true,
     "indoor": false,
-    "seasonNote": "연중 운영 (12/8~13 정비로 A코스 단독 · 50% 할인)",
-    "vehiclesOrGear": ["BMW X5 xDrive 40i M Sport"],
+    "seasonNote": "연중 운영 (월요일 휴무 · 12/15 정상 운영 복귀)",
+    "vehiclesOrGear": ["BMW X5 xDrive 40i M Sport", "THE NEW BMW X5 (주말 X5 BUS 이벤트)"],
     "vehiclePricing": [
       { "model": "BMW X5 xDrive 40i M Sport (오프로드 택시)", "price": "50,000원", "note": "20분 동승 · 면허 불필요" },
-      { "model": "BMW X5 xDrive 40i M Sport (오프로드 직접운전)", "price": "25,000 ~ 50,000원", "note": "12/8~13 정비 50% 할인 (30분) / 평상시 40분" }
+      { "model": "BMW X5 xDrive 40i M Sport (오프로드 직접운전)", "price": "50,000원", "note": "40분 주행 · 면허 필요" }
     ],
     "vehicleTags": ["suv_offroad"],
     "summary": "급경사·수로·통나무·사면 주행 등 평소 도로에서 절대 겪을 수 없는 오프로드 장애물을 X5 xDrive 40i M Sport로 돌파하는 체험.",
-    "tips": "12/8(화)~12/13(일) 동안은 정비로 A코스 모듈만 운영되며 이용료 50% 할인(2.5만 원, 30분)이 적용됩니다!",
+    "tips": "12/8~13 정비 기간이 끝나 12/15부터 정상가(5만 원·40분)로 복귀했습니다! 주말·공휴일에는 5세대 THE NEW BMW X5 차량 설명회(14:00) 및 X5 BUS 동승 특별 이벤트도 운영 중입니다.",
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/schedules/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "12/8~13 정비 50% 할인 · 12/09 확인"
+    "liveStatusLabel": "예약가능 (12/15 정상 복귀 · 12/14 확인)"
   },
   {
     "id": "hmg-taean-n-drift-taxi",
@@ -98,7 +98,7 @@
     "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "off_season",
-    "liveStatusLabel": "동계 휴장 · 예약불가 (12/09 확인)"
+    "liveStatusLabel": "동계 휴장 · 예약불가 (12/14 확인)"
   },
   {
     "id": "hmg-inje-n-taxi",
@@ -133,7 +133,7 @@
     "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월·2027.01 잔여 여유 · 12/09 확인)"
+    "liveStatusLabel": "예약가능 (12월·2027.01 잔여 여유 · 12/14 확인)"
   },
   {
     "id": "bmw-m-drift",
@@ -164,7 +164,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월~2027.01 · 12/09 확인)"
+    "liveStatusLabel": "예약가능 (12월~2027.01 · 12/14 확인)"
   },
   {
     "id": "hmg-n-drift-lv1",
@@ -193,7 +193,7 @@
     "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "off_season",
-    "liveStatusLabel": "동계 휴장 · 예약불가 (12/09 확인)"
+    "liveStatusLabel": "동계 휴장 · 예약불가 (12/14 확인)"
   },
   {
     "id": "amg-discover",
@@ -280,7 +280,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (2027.01 신정 포함 · 12/09 확인)"
+    "liveStatusLabel": "예약가능 (2027.01 신정 포함 · 12/14 확인)"
   },
   {
     "id": "bmw-night-drive",
@@ -309,7 +309,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/schedules/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/09 확인)"
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/14 확인)"
   },
   {
     "id": "bmw-starter-pack",
@@ -340,7 +340,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/09 확인)"
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/14 확인)"
   },
   {
     "id": "bmw-m-core",
@@ -370,7 +370,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/09 확인)"
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/14 확인)"
   },
   {
     "id": "hmg-level-1",
@@ -401,7 +401,7 @@
     "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "off_season",
-    "liveStatusLabel": "동계 휴장 · 예약불가 (12/09 확인)"
+    "liveStatusLabel": "동계 휴장 · 예약불가 (12/14 확인)"
   },
   {
     "id": "motorstudio-seoul-exhibit",
@@ -456,9 +456,11 @@
     ],
     "vehicleTags": ["ioniq_n", "genesis_kia", "suv_offroad"],
     "summary": "구루 동승·언택트 시승부터 구루가 직접 운전해 주는 헤리티지 드라이브(택시), 화·목 저녁 110분 시티 나이트 드라이브까지 전액 무료!",
-    "tips": "주말 및 인기 시간대는 조기 마감되므로 다음 달 예약 오픈을 미리 체크하세요. 테마 시승 고객은 2시간 무료 주차가 지원됩니다.",
+    "tips": "12월 예약 프로그램은 현재 모두 예약 완료(마감)되었습니다. 다음 달 예약 오픈 일정을 미리 체크하세요. 테마 시승 고객은 2시간 무료 주차가 지원됩니다.",
     "bookingUrl": "https://motorstudio.hyundai.com/seoul/cotn/at/utzInfo.do?strgCd=02",
-    "loginRequiredToCheckSeats": false
+    "loginRequiredToCheckSeats": false,
+    "liveStatus": "sold_out",
+    "liveStatusLabel": "12월 예약 마감 · 다음 달 확인 (12/14 확인)"
   },
   {
     "id": "bmw-free-visit-xbus",

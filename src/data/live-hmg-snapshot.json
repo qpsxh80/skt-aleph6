@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-09T05:34:47.000Z",
+  "fetchedAt": "2026-12-14T05:07:03.000Z",
   "source": "ego-browser (logged-in HMG Driving Experience)",
-  "experienceStatus": "운영 중인 일정이 없습니다 (태안 12/6 종료 후 동계 휴장)",
+  "experienceStatus": "운영 중인 일정이 없습니다 (태안 12/6 종료 후 동계 휴장 유지)",
   "activeProgramCount": 2,
   "programs": [
     {
@@ -46,7 +46,7 @@
       "name": "N 택시 (인제스피디움) 인제N 서킷 택시",
       "price": "70,000원",
       "status": "예약가능",
-      "remainingNote": "12월·2027.01 전 날짜 일자별 9~11매 잔여"
+      "remainingNote": "12/18~20, 12/26~27 및 2027.01 전 날짜 예약가능 유지"
     },
     {
       "category": "드라이빙 플레저",
@@ -55,7 +55,7 @@
       "vehicle": "아이오닉 5 N",
       "price": "80,000원",
       "status": "예약가능",
-      "remainingNote": "12월·2027.01 전 날짜 일자별 10:00~16:00 잔여"
+      "remainingNote": "12/18~20, 12/26~27 및 2027.01 전 날짜 예약가능 유지"
     },
     {
       "category": "드라이빙 플레저",
@@ -109,7 +109,7 @@
   "calendarInfo": {
     "dec2026": {
       "month": "2026년 12월",
-      "openDays": [11, 12, 13, 18, 19, 20, 26, 27]
+      "openDays": [18, 19, 20, 26, 27]
     },
     "jan2027": {
       "month": "2027년 1월",

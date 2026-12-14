@@ -293,6 +293,27 @@
     ]
   },
   {
+    "id": "evt-2026-12-15-bmw-open",
+    "date": "2026-12-15",
+    "endDate": "2026-12-31",
+    "title": "BMW 드라이빙 센터 12월 잔여 예약 · Off-Road 정상 운영 복귀",
+    "category": "center_schedule",
+    "brand": "bmw",
+    "region": "인천",
+    "venueId": "bmw-yeongjong",
+    "timeLabel": "12/15~31 화~일 운영 (성탄절 포함)",
+    "vehicles": [
+      "BMW X5 (Off-Road 정상가)",
+      "BMW M5",
+      "M4 · M3 Competition",
+      "iX3 50 xDrive",
+      "MINI JCW"
+    ],
+    "description": "ego-browser 실시간 조회(12/14) 기준, 12/8~13 Off-Road 정비 기간이 종료되어 12/15(화)부터 정상가(50,000원 · 40분)로 복귀합니다. 12/15~20, 12/22~27(12/25 성탄절 포함), 12/29~31 예약 가능!",
+    "url": "https://driving-center.bmw.co.kr/orders/programs/schedules/view",
+    "isVerifiedNotice": true
+  },
+  {
     "id": "evt-2026-12-15-motorstudio-science-end",
     "date": "2026-12-15",
     "title": "현대 모터스튜디오 서울 5F 'Have Fun with Science' 특별전 마감일",
@@ -329,6 +350,23 @@
     ]
   },
   {
+    "id": "evt-2026-12-19-bmw-x5-event",
+    "date": "2026-12-19",
+    "endDate": "2026-12-20",
+    "title": "[신규 이벤트] THE NEW BMW X5 (5세대) 주말 특별 이벤트",
+    "category": "center_schedule",
+    "brand": "bmw",
+    "region": "인천",
+    "venueId": "bmw-yeongjong",
+    "timeLabel": "주말·공휴일 · 차량 설명회 14:00 & X5 BUS 동승",
+    "vehicles": [
+      "THE NEW BMW X5 (G65 · 5세대)"
+    ],
+    "description": "12/11 공식 등록 신규 이벤트! 5세대 완전변경 BMW X5 차량 설명회(14:00)와 BMW Genius 동승 코스 투어 'BMW X5 BUS'(상담 완료 고객 선착순)가 주말 및 공휴일에 운영됩니다.",
+    "url": "https://driving-center.bmw.co.kr/customer/event/list/view",
+    "isVerifiedNotice": true
+  },
+  {
     "id": "evt-2026-12-19-inje-ntaxi",
     "date": "2026-12-19",
     "title": "인제스피디움 N 택시 운영 (토)",
@@ -363,6 +401,23 @@
       "아이오닉 6 N (8만)",
       "아이오닉 5 N (8만)"
     ]
+  },
+  {
+    "id": "evt-2026-12-25-bmw-x5-event",
+    "date": "2026-12-25",
+    "endDate": "2026-12-27",
+    "title": "[성탄절·주말] THE NEW BMW X5 차량 설명회(14:00) & X5 BUS",
+    "category": "center_schedule",
+    "brand": "bmw",
+    "region": "인천",
+    "venueId": "bmw-yeongjong",
+    "timeLabel": "12/25(금)~27(일) · 설명회 14:00",
+    "vehicles": [
+      "THE NEW BMW X5 (G65 · 5세대)"
+    ],
+    "description": "성탄절 공휴일과 연말 주말(12/25~27) BMW 드라이빙 센터에서 5세대 신형 BMW X5 차량 설명회(14:00)와 BMW X5 BUS 동승 체험이 진행됩니다.",
+    "url": "https://driving-center.bmw.co.kr/customer/event/list/view",
+    "isVerifiedNotice": true
   },
   {
     "id": "evt-2026-12-25-christmas",
@@ -422,20 +477,20 @@
     "id": "evt-2027-01-01-bmw-jan-open",
     "date": "2027-01-01",
     "endDate": "2027-01-31",
-    "title": "[신규 오픈] BMW 드라이빙 센터 2027년 1월 예약 개시 (1/1 신정 정상 운영!)",
+    "title": "[예약 오픈] BMW 드라이빙 센터 2027년 1월 운영 (1/1 신정 정상 운영 · X5 주말 이벤트)",
     "category": "booking_open",
     "brand": "bmw",
     "region": "인천",
     "venueId": "bmw-yeongjong",
     "timeLabel": "화~일 운영 (1/1 신정 포함 · 월요일 휴무)",
     "vehicles": [
+      "THE NEW BMW X5",
       "iX3 50 xDrive",
       "BMW M5",
       "M4 · M3 Competition",
-      "BMW X5",
       "MINI JCW"
     ],
-    "description": "ego-browser 실시간 조회(12/09) 기준, 2027년 1월 전체(월요일 1/4·11·18·25 제외 27일) 예약이 신규 오픈되었습니다! 1/1 신정에도 BMW iX3 Discovery, M Taxi, First M, Test Drive, Off-Road, Scenic Drive, On-Road 등 정상 운영 및 실시간 예약 가능합니다.",
+    "description": "ego-browser 실시간 조회(12/14) 기준, 2027년 1월 전체(월요일 1/4·11·18·25 제외 27일) 예약 가능! 1/1 신정에도 BMW iX3 Discovery, M Taxi, First M, Off-Road 및 신형 X5 주말·공휴일 특별 이벤트가 운영됩니다. (2027년 2월은 아직 미오픈)",
     "url": "https://driving-center.bmw.co.kr/orders/programs/schedules/view",
     "isVerifiedNotice": true
   },

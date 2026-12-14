@@ -55,7 +55,7 @@ export default function IntegratedCalendar({
 }: IntegratedCalendarProps) {
   const [year, setYear] = useState(2026);
   const [month, setMonth] = useState(11); // 0-indexed: 11 = December 2026
-  const [selectedDate, setSelectedDate] = useState("2026-12-09");
+  const [selectedDate, setSelectedDate] = useState("2026-12-14");
   const [activeCategories, setActiveCategories] = useState<EventCategory[]>([
     "booking_open",
     "center_schedule",
@@ -190,10 +190,10 @@ export default function IntegratedCalendar({
                 onClick={() => {
                   setYear(2026);
                   setMonth(11);
-                  setSelectedDate("2026-12-09");
+                  setSelectedDate("2026-12-14");
                 }}
               >
-                오늘 (12/9)
+                오늘 (12/14)
               </Button>
               <Button
                 variant="outline"
@@ -241,7 +241,7 @@ export default function IntegratedCalendar({
                 }
                 const dayEvts = eventsByDate.get(cell.dateStr) ?? [];
                 const isSelected = selectedDate === cell.dateStr;
-                const isToday = cell.dateStr === "2026-12-09";
+                const isToday = cell.dateStr === "2026-12-14";
                 const isMonday = cell.weekday === 1;
 
                 return (
