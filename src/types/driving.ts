@@ -72,6 +72,7 @@ export interface Program {
   loginRequiredToCheckSeats: boolean;
   liveStatus?: "available" | "partial" | "sold_out" | "off_season";
   liveStatusLabel?: string;
+  imageUrl?: string;
 }
 
 export interface CalendarEvent {
