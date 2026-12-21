@@ -46,7 +46,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/14 확인)",
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/21 확인)",
     "imageUrl": "/images/programs/bmw-m-taxi.jpg"
   },
   {
@@ -90,7 +90,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/schedules/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12/15 정상 복귀 · 12/14 확인)",
+    "liveStatusLabel": "예약가능 (12/15 정상 복귀 · 12/21 확인)",
     "imageUrl": "/images/programs/bmw-offroad-taxi.jpg"
   },
   {
@@ -144,7 +144,7 @@
     "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "off_season",
-    "liveStatusLabel": "동계 휴장 · 예약불가 (12/14 확인)",
+    "liveStatusLabel": "동계 휴장 · 예약불가 (12/21 확인)",
     "imageUrl": "/images/programs/hmg-taean-n-drift-taxi.jpg"
   },
   {
@@ -195,7 +195,7 @@
     "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/scheduleEvent/scheduleNotice/details?detailsKey=1520",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월·2027.01 잔여 여유 · 12/14 확인)",
+    "liveStatusLabel": "예약가능 (12월·2027.01 잔여 여유 · 12/21 확인)",
     "imageUrl": "/images/programs/hmg-inje-n-taxi.jpg"
   },
   {
@@ -245,7 +245,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월~2027.01 · 12/14 확인)",
+    "liveStatusLabel": "예약가능 (12월~2027.01 · 12/21 확인)",
     "imageUrl": "/images/programs/bmw-m-drift.jpg"
   },
   {
@@ -283,7 +283,7 @@
     "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "off_season",
-    "liveStatusLabel": "동계 휴장 · 예약불가 (12/14 확인)",
+    "liveStatusLabel": "동계 휴장 · 예약불가 (12/21 확인)",
     "imageUrl": "/images/programs/hmg-n-drift-lv1.jpg"
   },
   {
@@ -403,7 +403,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (2027.01 신정 포함 · 12/14 확인)",
+    "liveStatusLabel": "예약가능 (2027.01 신정 포함 · 12/21 확인)",
     "imageUrl": "/images/programs/bmw-ix3-discovery.jpg"
   },
   {
@@ -442,7 +442,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/schedules/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/14 확인)",
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/21 확인)",
     "imageUrl": "/images/programs/bmw-night-drive.jpg"
   },
   {
@@ -493,7 +493,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/14 확인)",
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/21 확인)",
     "imageUrl": "/images/programs/bmw-starter-pack.jpg"
   },
   {
@@ -538,7 +538,7 @@
     "bookingUrl": "https://driving-center.bmw.co.kr/orders/programs/products/view",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "available",
-    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/14 확인)",
+    "liveStatusLabel": "예약가능 (12월~2027.01 오픈 · 12/21 확인)",
     "imageUrl": "/images/programs/bmw-m-core.jpg"
   },
   {
@@ -591,7 +591,7 @@
     "bookingUrl": "https://drivingexperience.hyundai.co.kr/kr/main",
     "loginRequiredToCheckSeats": true,
     "liveStatus": "off_season",
-    "liveStatusLabel": "동계 휴장 · 예약불가 (12/14 확인)",
+    "liveStatusLabel": "동계 휴장 · 예약불가 (12/21 확인)",
     "imageUrl": "/images/programs/hmg-level-1.jpg"
   },
   {
@@ -610,7 +610,7 @@
     "reservationRequired": false,
     "winterAvailable": true,
     "indoor": true,
-    "seasonNote": "크리스마스 일루미네이션(18~06시) · TCR 특별전 · 과학전(~12/15)",
+    "seasonNote": "크리스마스 트리 일루미네이션(18~06시) · 다이캐스트 트리 · TCR 특별전",
     "vehiclesOrGear": [
       "엘란트라 N TCR",
       "아반떼 N",
@@ -688,7 +688,7 @@
     "bookingUrl": "https://motorstudio.hyundai.com/seoul/cotn/at/utzInfo.do?strgCd=02",
     "loginRequiredToCheckSeats": false,
     "liveStatus": "sold_out",
-    "liveStatusLabel": "12월 예약 마감 · 다음 달 확인 (12/14 확인)",
+    "liveStatusLabel": "12월 예약 마감 · 다음 달 확인 (12/21 확인)",
     "imageUrl": "/images/programs/motorstudio-seoul-testdrive.jpg"
   },
   {
@@ -735,9 +735,9 @@
       "suv_offroad"
     ],
     "summary": "예약 없이 방문해도 전시장 차량 탑승과 2층 카페에서 서킷 주행을 직관할 수 있습니다. 1만 원 X-Bus 투어와 주니어 캠퍼스도 인기!",
-    "tips": "주니어 캠퍼스는 월·화 휴무(수~일 09:00~18:00 운영)이므로 평일 방문 시 요일을 꼭 확인하세요.",
+    "tips": "주니어 캠퍼스는 월·화 휴무(수~일 09:00~18:00 운영)입니다. 12/12~27 '미리 메리 크리스마스' 친환경 자동차 만들기 및 12/24~25 럭키드로우 이벤트(MINI 레디백·우산·BMW 키링 등)도 진행 중!",
     "bookingUrl": "https://driving-center.bmw.co.kr/useAmount/view",
     "loginRequiredToCheckSeats": false,
-    "imageUrl": "/images/programs/bmw-ix3-discovery.jpg"
+    "imageUrl": "/images/programs/bmw-free-visit-xbus.jpg"
   }
 ]
